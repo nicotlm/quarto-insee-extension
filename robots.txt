@@ -1,0 +1,1 @@
+Sitemap: https://nicotlm.github.io/quarto-insee-extension/sitemap.xml
